@@ -18,6 +18,9 @@ def check_password(password):
     if any(char in special_chars for char in password):
         score += 1
 
+    if any(char.isupper() for char in password):
+    score += 1
+
     return score
 
 print("Welcome to the Password Strength Checker")
