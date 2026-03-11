@@ -35,7 +35,7 @@ strength_levels = ["Weak", "Medium", "Strong"]
 score = check_password(password)
 
 # Output result
-print("\nPassword Strength Result")
+print("\n===== Password Strength Result =====")
 
 if score == 0:
     print("Weak password")
