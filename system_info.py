@@ -20,6 +20,7 @@ def check_password(password):
 
     return score
 
+print("Welcome to the Password Strength Checker")
 
 # Input
 password = input("Enter a password to check: ")
